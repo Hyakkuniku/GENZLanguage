@@ -1,0 +1,56 @@
+chat: comment
+chat: sayless = \n line break or new line
+chat: if you want to new line whithin a string use \sayless
+
+
+chat: STRING EXAMPLE
+	tea string = "hello";
+	tea string1 = "world";
+sayless
+
+chat: PRINT EXAMPLE
+	spill string;
+	spill string1;
+sayless
+
+chat: CONCATENATE EXAMPLE
+	spill string vibeWith string1;
+sayless
+
+chat: INT EXAMPLE
+	noDeci num1 = 30;
+	spill num1;
+sayless
+
+chat: FLOAT EXAMPLE
+	yesDeci num2 = 79.5;
+	spill num2;
+sayless
+
+chat: ARITHMETIC EXAMPlE
+	yesDeci total = 0;
+	
+	chat: ADDITION
+	tea sum = num1 + num2;
+	spill "sum: \sayless" vibeWith sum;
+sayless
+
+	chat: MULTIPLICATION
+	tea product = num1 * num2;
+	spill "product: \sayless" vibeWith product;
+sayless
+
+	chat: SUBTRACTION
+	tea difference = num1 - num2;
+	spill "difference \sayless" vibeWith difference;
+sayless
+
+	chat: DIVISION
+	tea quotient = num1 / num2;
+	spill "qoutient: \sayless" vibeWith quotient;
+sayless
+
+
+
+
+
